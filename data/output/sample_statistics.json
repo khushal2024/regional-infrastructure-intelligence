@@ -1,0 +1,34 @@
+{
+  "total_records": 7,
+  "successful_records": 6,
+  "records_requiring_review": 1,
+  "total_transformations": 12,
+  "total_validation_issues": 1,
+  "field_statistics": {
+    "name": {
+      "processed": 7,
+      "changed": 1,
+      "failed": 0
+    },
+    "operator": {
+      "processed": 7,
+      "changed": 2,
+      "failed": 0
+    },
+    "category": {
+      "processed": 7,
+      "changed": 5,
+      "failed": 0
+    },
+    "voltage": {
+      "processed": 7,
+      "changed": 2,
+      "failed": 1
+    },
+    "capacity": {
+      "processed": 7,
+      "changed": 2,
+      "failed": 0
+    }
+  }
+}

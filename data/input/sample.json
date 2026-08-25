@@ -1,0 +1,58 @@
+[
+  {
+    "record_id": "INF-001",
+    "name": "  Peshawar 132KV Sub Station ",
+    "operator": "WAPDA",
+    "type": "sub-station",
+    "voltage": "132 kV",
+    "capacity": "50 MW"
+  },
+  {
+    "record_id": "INF-002",
+    "name": "Peshawar Substation",
+    "operator": "wapda",
+    "type": "Sub Station",
+    "voltage": "132000 V",
+    "capacity": "50000 kW"
+  },
+  {
+    "record_id": "INF-003",
+    "name": "Charsadda Solar Farm",
+    "operator": "ABC Energy",
+    "type": "solar farm",
+    "voltage": "0.132 MV",
+    "capacity": "0.05 GW"
+  },
+  {
+    "record_id": "INF-004",
+    "name": "Telecom Tower A",
+    "operator": "Telecom Company",
+    "type": "telecom tower",
+    "voltage": null,
+    "capacity": null
+  },
+  {
+    "record_id": "INF-005",
+    "name": "Public Health Facility",
+    "operator": "N/A",
+    "type": "public facility",
+    "voltage": "unknown",
+    "capacity": "N/A"
+  },
+  {
+    "record_id": "INF-006",
+    "name": "Wind Farm North",
+    "operator": "Green Power",
+    "type": "wind",
+    "voltage": "33KV",
+    "capacity": "25 MW"
+  },
+  {
+    "record_id": "INF-007",
+    "name": "Malformed Voltage Facility",
+    "operator": "Unknown Operator",
+    "type": "substation",
+    "voltage": "abc",
+    "capacity": "10 MW"
+  }
+]

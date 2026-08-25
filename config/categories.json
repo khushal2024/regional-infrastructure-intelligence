@@ -1,0 +1,13 @@
+{
+  "substation": "substation",
+  "sub station": "substation",
+  "sub-station": "substation",
+  "power line": "power_line",
+  "powerline": "power_line",
+  "solar farm": "solar",
+  "solar plant": "solar",
+  "wind farm": "wind",
+  "telecom tower": "telecom_tower",
+  "connection point": "connection_point",
+  "public facility": "public_facility"
+}

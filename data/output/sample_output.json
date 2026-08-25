@@ -1,0 +1,532 @@
+[
+  {
+    "record_id": "INF-001",
+    "source": {
+      "record_id": "INF-001",
+      "name": "  Peshawar 132KV Sub Station ",
+      "operator": "WAPDA",
+      "type": "sub-station",
+      "voltage": "132 kV",
+      "capacity": "50 MW"
+    },
+    "normalized": {
+      "name": "Peshawar 132KV Sub Station",
+      "operator": "WAPDA",
+      "category": "substation",
+      "voltage": 132.0,
+      "voltage_unit": "kV",
+      "capacity": 50.0,
+      "capacity_unit": "MW"
+    },
+    "review_required": false,
+    "review_reasons": [],
+    "audit": [
+      {
+        "field": "name",
+        "operation": "text_normalization",
+        "original_value": "  Peshawar 132KV Sub Station ",
+        "normalized_value": "Peshawar 132KV Sub Station",
+        "rule": "TextNormalizer.normalize_name",
+        "changed": true,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "operator",
+        "operation": "mapping",
+        "original_value": "WAPDA",
+        "normalized_value": "WAPDA",
+        "rule": "config/operators.json",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "category",
+        "operation": "mapping",
+        "original_value": "sub-station",
+        "normalized_value": "substation",
+        "rule": "config/categories.json",
+        "changed": true,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "voltage",
+        "operation": "unit_conversion",
+        "original_value": "132 kV",
+        "normalized_value": 132.0,
+        "rule": "Voltage → kV",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "capacity",
+        "operation": "unit_conversion",
+        "original_value": "50 MW",
+        "normalized_value": 50.0,
+        "rule": "Capacity → MW",
+        "changed": false,
+        "success": true,
+        "message": null
+      }
+    ]
+  },
+  {
+    "record_id": "INF-002",
+    "source": {
+      "record_id": "INF-002",
+      "name": "Peshawar Substation",
+      "operator": "wapda",
+      "type": "Sub Station",
+      "voltage": "132000 V",
+      "capacity": "50000 kW"
+    },
+    "normalized": {
+      "name": "Peshawar Substation",
+      "operator": "WAPDA",
+      "category": "substation",
+      "voltage": 132.0,
+      "voltage_unit": "kV",
+      "capacity": 50.0,
+      "capacity_unit": "MW"
+    },
+    "review_required": false,
+    "review_reasons": [],
+    "audit": [
+      {
+        "field": "name",
+        "operation": "text_normalization",
+        "original_value": "Peshawar Substation",
+        "normalized_value": "Peshawar Substation",
+        "rule": "TextNormalizer.normalize_name",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "operator",
+        "operation": "mapping",
+        "original_value": "wapda",
+        "normalized_value": "WAPDA",
+        "rule": "config/operators.json",
+        "changed": true,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "category",
+        "operation": "mapping",
+        "original_value": "Sub Station",
+        "normalized_value": "substation",
+        "rule": "config/categories.json",
+        "changed": true,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "voltage",
+        "operation": "unit_conversion",
+        "original_value": "132000 V",
+        "normalized_value": 132.0,
+        "rule": "Voltage → kV",
+        "changed": true,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "capacity",
+        "operation": "unit_conversion",
+        "original_value": "50000 kW",
+        "normalized_value": 50.0,
+        "rule": "Capacity → MW",
+        "changed": true,
+        "success": true,
+        "message": null
+      }
+    ]
+  },
+  {
+    "record_id": "INF-003",
+    "source": {
+      "record_id": "INF-003",
+      "name": "Charsadda Solar Farm",
+      "operator": "ABC Energy",
+      "type": "solar farm",
+      "voltage": "0.132 MV",
+      "capacity": "0.05 GW"
+    },
+    "normalized": {
+      "name": "Charsadda Solar Farm",
+      "operator": "ABC Energy",
+      "category": "solar",
+      "voltage": 132.0,
+      "voltage_unit": "kV",
+      "capacity": 50.0,
+      "capacity_unit": "MW"
+    },
+    "review_required": false,
+    "review_reasons": [],
+    "audit": [
+      {
+        "field": "name",
+        "operation": "text_normalization",
+        "original_value": "Charsadda Solar Farm",
+        "normalized_value": "Charsadda Solar Farm",
+        "rule": "TextNormalizer.normalize_name",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "operator",
+        "operation": "mapping",
+        "original_value": "ABC Energy",
+        "normalized_value": "ABC Energy",
+        "rule": "config/operators.json",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "category",
+        "operation": "mapping",
+        "original_value": "solar farm",
+        "normalized_value": "solar",
+        "rule": "config/categories.json",
+        "changed": true,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "voltage",
+        "operation": "unit_conversion",
+        "original_value": "0.132 MV",
+        "normalized_value": 132.0,
+        "rule": "Voltage → kV",
+        "changed": true,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "capacity",
+        "operation": "unit_conversion",
+        "original_value": "0.05 GW",
+        "normalized_value": 50.0,
+        "rule": "Capacity → MW",
+        "changed": true,
+        "success": true,
+        "message": null
+      }
+    ]
+  },
+  {
+    "record_id": "INF-004",
+    "source": {
+      "record_id": "INF-004",
+      "name": "Telecom Tower A",
+      "operator": "Telecom Company",
+      "type": "telecom tower",
+      "voltage": null,
+      "capacity": null
+    },
+    "normalized": {
+      "name": "Telecom Tower A",
+      "operator": "Telecom Company",
+      "category": "telecom_tower",
+      "voltage": null,
+      "voltage_unit": "kV",
+      "capacity": null,
+      "capacity_unit": "MW"
+    },
+    "review_required": false,
+    "review_reasons": [],
+    "audit": [
+      {
+        "field": "name",
+        "operation": "text_normalization",
+        "original_value": "Telecom Tower A",
+        "normalized_value": "Telecom Tower A",
+        "rule": "TextNormalizer.normalize_name",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "operator",
+        "operation": "mapping",
+        "original_value": "Telecom Company",
+        "normalized_value": "Telecom Company",
+        "rule": "config/operators.json",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "category",
+        "operation": "mapping",
+        "original_value": "telecom tower",
+        "normalized_value": "telecom_tower",
+        "rule": "config/categories.json",
+        "changed": true,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "voltage",
+        "operation": "unit_conversion",
+        "original_value": null,
+        "normalized_value": null,
+        "rule": "Voltage → kV",
+        "changed": false,
+        "success": true,
+        "message": "Missing value"
+      },
+      {
+        "field": "capacity",
+        "operation": "unit_conversion",
+        "original_value": null,
+        "normalized_value": null,
+        "rule": "Capacity → MW",
+        "changed": false,
+        "success": true,
+        "message": "Missing value"
+      }
+    ]
+  },
+  {
+    "record_id": "INF-005",
+    "source": {
+      "record_id": "INF-005",
+      "name": "Public Health Facility",
+      "operator": "N/A",
+      "type": "public facility",
+      "voltage": "unknown",
+      "capacity": "N/A"
+    },
+    "normalized": {
+      "name": "Public Health Facility",
+      "operator": null,
+      "category": "public_facility",
+      "voltage": null,
+      "voltage_unit": "kV",
+      "capacity": null,
+      "capacity_unit": "MW"
+    },
+    "review_required": false,
+    "review_reasons": [],
+    "audit": [
+      {
+        "field": "name",
+        "operation": "text_normalization",
+        "original_value": "Public Health Facility",
+        "normalized_value": "Public Health Facility",
+        "rule": "TextNormalizer.normalize_name",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "operator",
+        "operation": "mapping",
+        "original_value": "N/A",
+        "normalized_value": null,
+        "rule": "config/operators.json",
+        "changed": true,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "category",
+        "operation": "mapping",
+        "original_value": "public facility",
+        "normalized_value": "public_facility",
+        "rule": "config/categories.json",
+        "changed": true,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "voltage",
+        "operation": "unit_conversion",
+        "original_value": "unknown",
+        "normalized_value": null,
+        "rule": "Voltage → kV",
+        "changed": false,
+        "success": true,
+        "message": "Missing value"
+      },
+      {
+        "field": "capacity",
+        "operation": "unit_conversion",
+        "original_value": "N/A",
+        "normalized_value": null,
+        "rule": "Capacity → MW",
+        "changed": false,
+        "success": true,
+        "message": "Missing value"
+      }
+    ]
+  },
+  {
+    "record_id": "INF-006",
+    "source": {
+      "record_id": "INF-006",
+      "name": "Wind Farm North",
+      "operator": "Green Power",
+      "type": "wind",
+      "voltage": "33KV",
+      "capacity": "25 MW"
+    },
+    "normalized": {
+      "name": "Wind Farm North",
+      "operator": "Green Power",
+      "category": "wind",
+      "voltage": 33.0,
+      "voltage_unit": "kV",
+      "capacity": 25.0,
+      "capacity_unit": "MW"
+    },
+    "review_required": false,
+    "review_reasons": [],
+    "audit": [
+      {
+        "field": "name",
+        "operation": "text_normalization",
+        "original_value": "Wind Farm North",
+        "normalized_value": "Wind Farm North",
+        "rule": "TextNormalizer.normalize_name",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "operator",
+        "operation": "mapping",
+        "original_value": "Green Power",
+        "normalized_value": "Green Power",
+        "rule": "config/operators.json",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "category",
+        "operation": "mapping",
+        "original_value": "wind",
+        "normalized_value": "wind",
+        "rule": "config/categories.json",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "voltage",
+        "operation": "unit_conversion",
+        "original_value": "33KV",
+        "normalized_value": 33.0,
+        "rule": "Voltage → kV",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "capacity",
+        "operation": "unit_conversion",
+        "original_value": "25 MW",
+        "normalized_value": 25.0,
+        "rule": "Capacity → MW",
+        "changed": false,
+        "success": true,
+        "message": null
+      }
+    ]
+  },
+  {
+    "record_id": "INF-007",
+    "source": {
+      "record_id": "INF-007",
+      "name": "Malformed Voltage Facility",
+      "operator": "Unknown Operator",
+      "type": "substation",
+      "voltage": "abc",
+      "capacity": "10 MW"
+    },
+    "normalized": {
+      "name": "Malformed Voltage Facility",
+      "operator": "Unknown Operator",
+      "category": "substation",
+      "voltage": null,
+      "voltage_unit": "kV",
+      "capacity": 10.0,
+      "capacity_unit": "MW"
+    },
+    "review_required": true,
+    "review_reasons": [
+      "Invalid voltage format"
+    ],
+    "audit": [
+      {
+        "field": "name",
+        "operation": "text_normalization",
+        "original_value": "Malformed Voltage Facility",
+        "normalized_value": "Malformed Voltage Facility",
+        "rule": "TextNormalizer.normalize_name",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "operator",
+        "operation": "mapping",
+        "original_value": "Unknown Operator",
+        "normalized_value": "Unknown Operator",
+        "rule": "config/operators.json",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "category",
+        "operation": "mapping",
+        "original_value": "substation",
+        "normalized_value": "substation",
+        "rule": "config/categories.json",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "voltage",
+        "operation": "unit_conversion",
+        "original_value": "abc",
+        "normalized_value": null,
+        "rule": "Voltage → kV",
+        "changed": false,
+        "success": false,
+        "message": "Invalid voltage format"
+      },
+      {
+        "field": "capacity",
+        "operation": "unit_conversion",
+        "original_value": "10 MW",
+        "normalized_value": 10.0,
+        "rule": "Capacity → MW",
+        "changed": false,
+        "success": true,
+        "message": null
+      },
+      {
+        "field": "voltage",
+        "operation": "validation",
+        "original_value": "abc",
+        "normalized_value": null,
+        "rule": "INVALID_UNIT_VALUE",
+        "changed": false,
+        "success": false,
+        "message": "Invalid voltage format"
+      }
+    ]
+  }
+]

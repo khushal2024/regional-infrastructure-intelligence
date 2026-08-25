@@ -1,0 +1,8 @@
+record_id,name,operator,type,voltage,capacity
+INF-001,"  Peshawar 132KV Sub Station ","WAPDA","sub-station","132 kV","50 MW"
+INF-002,"Peshawar Substation","wapda","Sub Station","132000 V","50000 kW"
+INF-003,"Charsadda Solar Farm","ABC Energy","solar farm","0.132 MV","0.05 GW"
+INF-004,"Telecom Tower A","Telecom Company","telecom tower",,
+INF-005,"Public Health Facility","N/A","public facility","unknown","N/A"
+INF-006,"Wind Farm North","Green Power","wind","33KV","25 MW"
+INF-007,"Malformed Voltage Facility","Unknown Operator","substation","abc","10 MW"

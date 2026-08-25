@@ -1,0 +1,18 @@
+{
+  "missing_values": [
+    "",
+    "n/a",
+    "na",
+    "unknown",
+    "not available",
+    "-"
+  ],
+  "units": {
+    "voltage": {
+      "base_unit": "kV"
+    },
+    "capacity": {
+      "base_unit": "MW"
+    }
+  }
+}
